@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use or cite this commercial nail dust collector benchmark dataset, please cite it using the metadata below."
+type: dataset
+title: "2026 Commercial Nail Dust Collector Benchmark Dataset: OEM Specifications, Filter Dimensions & 3-Year Consumable TCO"
+version: "2026.12"
+date-released: "2026-12-29"
+license: CC-BY-4.0
+url: "https://oatform.com/research/2026-nail-dust-noise-filter-benchmark/"
+repository-code: "https://github.com/ostrovpolio337-maker/oatform-nail-collector-benchmark"
+authors:
+  - name: "OATFORM Studio Hardware"
+    website: "https://oatform.com/"
+    email: "pr@oatform.com"
+keywords:
+  - nail dust collector
+  - nail salon ventilation
+  - EN 1822 H13 HEPA
+  - indoor air quality
+  - salon ergonomics
+  - consumable TCO
+  - open dataset
+abstract: >-
+  Open CC BY 4.0 commercial hardware specification, filter millimeter dimension,
+  acoustic class, and 3-year consumable total cost of ownership (TCO) benchmark
+  dataset across 19 commercial nail dust collector models (verified 2026-12-29).
+  Explicitly separates manufacturer-published OEM specifications from modeled
+  1,250-client/year commercial salon TCO calculations.
