@@ -1,0 +1,62 @@
+{
+  "profile": "tabular-data-package",
+  "name": "oatform-2026-nail-collector-benchmark",
+  "title": "2026 Commercial Nail Dust Collector Benchmark Dataset",
+  "description": "OEM specifications, filter dimensions, washability protocols, acoustic classes, and modeled 3-year salon consumable TCO across 19 commercial nail dust collector models.",
+  "version": "2026.12.29",
+  "homepage": "https://oatform.com/research/2026-nail-dust-noise-filter-benchmark/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "OATFORM Studio Hardware",
+      "role": "publisher",
+      "path": "https://oatform.com/",
+      "email": "pr@oatform.com"
+    }
+  ],
+  "keywords": [
+    "nail-dust-collector",
+    "hepa-filtration",
+    "salon-ventilation",
+    "indoor-air-quality",
+    "open-data",
+    "tco-benchmark"
+  ],
+  "resources": [
+    {
+      "name": "oatform-2026-nail-collector-benchmark",
+      "path": "data/oatform-2026-nail-collector-benchmark.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "model_id", "type": "string", "constraints": { "required": true, "unique": true } },
+          { "name": "brand_and_model", "type": "string", "constraints": { "required": true } },
+          { "name": "architecture_class", "type": "string" },
+          { "name": "motor_power_and_type", "type": "string" },
+          { "name": "filtration_grade_and_seal", "type": "string" },
+          { "name": "filter_format_mm", "type": "string" },
+          { "name": "washability_protocol", "type": "string" },
+          { "name": "loaded_50cm_noise_class_dba", "type": "string" },
+          { "name": "chassis_dimensions_mm", "type": "string" },
+          { "name": "hardware_price_usd", "type": "number" },
+          { "name": "unit_filter_price_usd", "type": "number" },
+          { "name": "annual_filter_usd_25_clients_wk", "type": "number" },
+          { "name": "three_year_filter_only_usd_25_clients_wk", "type": "number" },
+          { "name": "three_year_total_tco_usd_25_clients_wk", "type": "number" },
+          { "name": "evidence_type", "type": "string", "constraints": { "enum": ["manufacturer_published", "modeled_estimate"] } },
+          { "name": "source_checked_at", "type": "date" },
+          { "name": "tco_model_notes", "type": "string" }
+        ]
+      }
+    }
+  ]
+}
