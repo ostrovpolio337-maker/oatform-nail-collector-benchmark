@@ -1,0 +1,34 @@
+{
+  "title": "2026 Commercial Nail Dust Collector Benchmark Dataset: 50 cm Loaded Acoustics, Static Pressure & 3-Year OEM Filter Economics (19 Models)",
+  "upload_type": "dataset",
+  "description": "Standardized 19-model open dataset benchmarking commercial and entry-level manicure nail dust collectors across motor architecture, static pressure class, filter media & dimensions (mm), 50 cm loaded operator-ear acoustics (dBA), and modeled 3-year total cost of ownership (1,250 clients/year). Explicitly distinguishes manufacturer_published OEM specs from modeled_estimate TCO. Full study: https://oatform.com/research/2026-nail-dust-noise-filter-benchmark/",
+  "creators": [
+    {
+      "name": "OATFORM Studio Hardware",
+      "affiliation": "OATFORM Studio Hardware Engineering Team"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "nail dust collector",
+    "EN 1822 H13",
+    "HEPA filtration",
+    "salon air quality",
+    "occupational hygiene",
+    "static pressure",
+    "acoustic benchmark",
+    "3-year TCO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oatform.com/research/2026-nail-dust-noise-filter-benchmark/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://oatform.com/tools/nail-dust-collector-filter-finder/",
+      "relation": "isReferencedBy",
+      "resource_type": "software"
+    }
+  ]
+}
