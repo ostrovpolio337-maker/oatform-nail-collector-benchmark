@@ -9,9 +9,13 @@ Open commercial hardware specification, filter dimension, acoustic class, and 3-
 Published under **Creative Commons Attribution 4.0 (CC BY 4.0)** by **OATFORM Studio Hardware** to support salon owners, cosmetology school directors, commercial fit-out architects, occupational hygiene researchers, and beauty trade journalists.
 
 - **Full Interactive Study & Methodology**: [https://oatform.com/research/2026-nail-dust-noise-filter-benchmark/](https://oatform.com/research/2026-nail-dust-noise-filter-benchmark/)
-- **Interactive 21-Model Filter Size & 3-Year Cost Finder (Free, Zero Login)**: [https://oatform.com/tools/nail-dust-collector-filter-finder/](https://oatform.com/tools/nail-dust-collector-filter-finder/)
+- **Interactive Filter Size & 3-Year Cost Finder (Free, Zero Login)**: [https://oatform.com/tools/nail-dust-collector-filter-finder/](https://oatform.com/tools/nail-dust-collector-filter-finder/) *(Embed widget: `https://oatform.com/embed/filter-finder/`)*
+- **Manicure Desk & Flush Cut-Out Compatibility Checker**: [https://oatform.com/tools/manicure-desk-compatibility-checker/](https://oatform.com/tools/manicure-desk-compatibility-checker/) *(Embed widget: `https://oatform.com/embed/desk-checker/`)*
+- **Multi-Chair Salon Ventilation CFM & Acoustic dBA Calculator**: [https://oatform.com/tools/salon-ventilation-noise-calculator/](https://oatform.com/tools/salon-ventilation-noise-calculator/) *(Embed widget: `https://oatform.com/embed/ventilation-calculator/`)*
+- **Solo Nail Suite Year-1 Startup Cost & Payback Estimator**: [https://oatform.com/tools/nail-suite-startup-cost-calculator/](https://oatform.com/tools/nail-suite-startup-cost-calculator/) *(Embed widget: `https://oatform.com/embed/startup-cost-calculator/`)*
 - **Universal Millimeter Filter Size Measurement Chart (170–255 mm)**: [https://oatform.com/guides/nail-dust-collector-filter-size-chart/](https://oatform.com/guides/nail-dust-collector-filter-size-chart/)
 - **Printable Commercial Architect & Millwork Spec Sheet**: [https://oatform.com/spec-sheet/](https://oatform.com/spec-sheet/)
+- **Cosmetology & Nail School Clinic Procurement Guide (15–60 Stations)**: [https://oatform.com/guides/cosmetology-school-nail-equipment-procurement-guide/](https://oatform.com/guides/cosmetology-school-nail-equipment-procurement-guide/)
 - **28-Term Salon Ventilation & EN 1822 H13 Engineering Glossary**: [https://oatform.com/glossary/](https://oatform.com/glossary/)
 
 ---
